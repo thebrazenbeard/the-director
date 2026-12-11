@@ -17,6 +17,8 @@ from runtime.director.coordinator import DirectorCoordinator
 from runtime.director.messenger import DirectorMailbox
 
 
+import utils.transport
+import utils.session
 def main() -> None:
     goal = {
         "goal_id": "local_quality_demo",
